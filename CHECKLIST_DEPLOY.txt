@@ -1,0 +1,64 @@
+═══════════════════════════════════════════════════════
+  CHECKLIST DE DEPLOY - Marque conforme avança
+═══════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────┐
+│ PREPARAÇÃO                                           │
+└─────────────────────────────────────────────────────┘
+[ ] Código testado localmente e funcionando
+[ ] Repositório Git criado (GitHub/GitLab)
+[ ] Código commitado e enviado para o repositório
+[ ] Conta criada no Render.com
+[ ] Conta criada no Vercel.com
+
+┌─────────────────────────────────────────────────────┐
+│ BACKEND - RENDER                                     │
+└─────────────────────────────────────────────────────┘
+[ ] Acessei render.com e criei conta
+[ ] Criei novo Web Service
+[ ] Conectei repositório Git
+[ ] Configurei Root Directory: backend
+[ ] Configurei Build Command: npm install
+[ ] Configurei Start Command: npm start
+[ ] Adicionei variável PORT (vazio)
+[ ] Adicionei variável FRONTEND_URL (placeholder)
+[ ] Iniciei o deploy
+[ ] Deploy concluído com sucesso
+[ ] Testei URL do backend: /api/contador funciona
+[ ] ANOTEI A URL DO BACKEND: _________________________
+
+┌─────────────────────────────────────────────────────┐
+│ FRONTEND - VERCEL                                    │
+└─────────────────────────────────────────────────────┘
+[ ] Acessei vercel.com e criei conta
+[ ] Importei projeto do repositório
+[ ] Configurei Root Directory: frontend
+[ ] Framework detectado: Next.js
+[ ] Adicionei variável NEXT_PUBLIC_API_URL
+[ ] Colei URL do backend no Vercel
+[ ] Iniciei o deploy
+[ ] Deploy concluído com sucesso
+[ ] ANOTEI A URL DO FRONTEND: _________________________
+
+┌─────────────────────────────────────────────────────┐
+│ CONEXÃO FINAL                                        │
+└─────────────────────────────────────────────────────┘
+[ ] Voltei ao Render
+[ ] Atualizei variável FRONTEND_URL com URL do Vercel
+[ ] Salvei as alterações
+[ ] Aguardei reinício do serviço (1-2 min)
+[ ] Testei frontend no navegador
+[ ] Contador aparece e funciona
+[ ] Botão "Atualizar" funciona
+[ ] Contador incrementa corretamente
+
+┌─────────────────────────────────────────────────────┐
+│ ✅ TUDO FUNCIONANDO!                                 │
+└─────────────────────────────────────────────────────┘
+
+URLs finais:
+Backend:  https://_____________________.onrender.com
+Frontend: https://_____________________.vercel.app
+
+═══════════════════════════════════════════════════════
+

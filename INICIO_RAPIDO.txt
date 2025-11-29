@@ -1,0 +1,59 @@
+═══════════════════════════════════════════════════════
+  GUIA RÁPIDO - POR ONDE COMEÇAR
+═══════════════════════════════════════════════════════
+
+ORDEM: Teste Local → Deploy Backend → Deploy Frontend
+
+───────────────────────────────────────────────────────
+1️⃣ TESTAR LOCALMENTE (FAÇA PRIMEIRO!)
+───────────────────────────────────────────────────────
+
+1. Criar arquivo backend/.env:
+   PORT=3001
+   FRONTEND_URL=http://localhost:3000
+
+2. Criar arquivo frontend/.env.local:
+   NEXT_PUBLIC_API_URL=http://localhost:3001
+
+3. Executar: TesteOn.bat
+   OU manualmente:
+   - Terminal 1: cd backend && npm start
+   - Terminal 2: cd frontend && npm run dev
+
+4. Testar: http://localhost:3000
+
+───────────────────────────────────────────────────────
+2️⃣ DEPLOY BACKEND NO RENDER
+───────────────────────────────────────────────────────
+
+1. Acesse: https://render.com
+2. New + → Web Service
+3. Conecte repositório Git
+4. Configure:
+   - Root Directory: backend
+   - Build Command: npm install
+   - Start Command: npm start
+   - Environment: Node
+5. Deploy e copie a URL (ex: https://xxx.onrender.com)
+
+───────────────────────────────────────────────────────
+3️⃣ DEPLOY FRONTEND NO VERCEL
+───────────────────────────────────────────────────────
+
+1. Acesse: https://vercel.com
+2. Add New → Project
+3. Conecte repositório Git
+4. Configure:
+   - Root Directory: frontend
+   - Framework: Next.js
+   - Environment Variable:
+     NEXT_PUBLIC_API_URL = URL do Render
+5. Deploy e copie a URL (ex: https://xxx.vercel.app)
+
+6. Volte ao Render e atualize:
+   FRONTEND_URL = URL do Vercel
+
+───────────────────────────────────────────────────────
+✅ PRONTO! Tudo funcionando!
+───────────────────────────────────────────────────────
+

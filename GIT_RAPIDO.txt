@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════
+  COLOCAR PROJETO NO GITHUB - GUIA RÁPIDO
+═══════════════════════════════════════════════════════
+
+OPÇÃO 1: USAR O SCRIPT AUTOMÁTICO
+───────────────────────────────────────────────────────
+Execute: colocar_no_git.bat
+
+Depois siga os passos 2 e 3 abaixo.
+
+───────────────────────────────────────────────────────
+OPÇÃO 2: MANUAL (PASSO A PASSO)
+───────────────────────────────────────────────────────
+
+1️⃣ PREPARAR LOCALMENTE
+───────────────────────────────────────────────────────
+Abra PowerShell na pasta do projeto e execute:
+
+git init
+git add .
+git commit -m "Primeiro commit: projeto TesteOn"
+
+───────────────────────────────────────────────────────
+2️⃣ CRIAR REPOSITÓRIO NO GITHUB
+───────────────────────────────────────────────────────
+
+1. Acesse: https://github.com
+2. Clique no "+" → New repository
+3. Nome: TesteOn
+4. Public (ou Private se preferir)
+5. NÃO marque nada (README, .gitignore, license)
+6. Create repository
+
+───────────────────────────────────────────────────────
+3️⃣ CONECTAR E ENVIAR
+───────────────────────────────────────────────────────
+
+O GitHub vai mostrar comandos. Execute no PowerShell:
+
+git remote add origin https://github.com/SEU_USUARIO/TesteOn.git
+git branch -M main
+git push -u origin main
+
+(Substitua SEU_USUARIO pelo seu usuário do GitHub)
+
+Se pedir autenticação:
+- Username: seu usuário GitHub
+- Password: use Personal Access Token (não a senha)
+
+Como criar token:
+GitHub → Settings → Developer settings → 
+Personal access tokens → Tokens (classic) → 
+Generate new token → Marque "repo" → Generate
+
+───────────────────────────────────────────────────────
+✅ PRONTO!
+───────────────────────────────────────────────────────
+
+Agora volte ao Render e conecte o repositório!
+
+═══════════════════════════════════════════════════════
+

@@ -1,0 +1,89 @@
+═══════════════════════════════════════════════════════
+  GUIA RÁPIDO DE DEPLOY - VERCEL + RENDER
+═══════════════════════════════════════════════════════
+
+⚠️ IMPORTANTE: Teste localmente primeiro!
+
+───────────────────────────────────────────────────────
+1️⃣ BACKEND NO RENDER
+───────────────────────────────────────────────────────
+
+1. Acesse: https://render.com
+2. New + → Web Service
+3. Conecte repositório Git
+4. Configure:
+   ✓ Nome: testeon-backend
+   ✓ Root Directory: backend ⚠️
+   ✓ Build Command: npm install
+   ✓ Start Command: npm start
+   ✓ Environment: Node
+   
+5. Environment Variables:
+   - PORT: (deixe vazio)
+   - FRONTEND_URL: https://placeholder.vercel.app
+     (atualize depois com URL real do Vercel)
+
+6. Create Web Service
+7. Aguarde deploy (2-5 min)
+8. Copie URL: https://xxx.onrender.com
+9. Teste: https://xxx.onrender.com/api/contador
+
+───────────────────────────────────────────────────────
+2️⃣ FRONTEND NO VERCEL
+───────────────────────────────────────────────────────
+
+1. Acesse: https://vercel.com
+2. Add New → Project
+3. Conecte repositório Git
+4. Configure:
+   ✓ Framework: Next.js
+   ✓ Root Directory: frontend ⚠️
+   ✓ Build: npm run build (automático)
+   
+5. Environment Variables:
+   - NEXT_PUBLIC_API_URL: https://xxx.onrender.com
+     (cole a URL do Render aqui!)
+
+6. Deploy
+7. Aguarde (1-2 min)
+8. Copie URL: https://xxx.vercel.app
+
+───────────────────────────────────────────────────────
+3️⃣ CONECTAR TUDO
+───────────────────────────────────────────────────────
+
+1. Volte ao Render
+2. Environment → FRONTEND_URL
+3. Cole URL do Vercel: https://xxx.vercel.app
+4. Save (reinicia automaticamente)
+5. Aguarde 1-2 min
+6. Teste: https://xxx.vercel.app
+
+───────────────────────────────────────────────────────
+✅ PRONTO!
+───────────────────────────────────────────────────────
+
+Anote suas URLs:
+Backend:  https://_____________________.onrender.com
+Frontend: https://_____________________.vercel.app
+
+───────────────────────────────────────────────────────
+🐛 PROBLEMAS COMUNS
+───────────────────────────────────────────────────────
+
+❌ "Cannot GET /"
+   → Root Directory errado (deve ser "backend")
+
+❌ CORS Error
+   → FRONTEND_URL não configurado no Render
+
+❌ Frontend não conecta
+   → NEXT_PUBLIC_API_URL não configurado no Vercel
+
+❌ Build failed
+   → Veja os logs e verifique package.json
+
+───────────────────────────────────────────────────────
+
+Para guia completo: veja GUIA_DEPLOY.md
+

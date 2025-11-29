@@ -1,0 +1,51 @@
+PROJETO TESTE - VERCEL + RENDER
+================================
+
+ESTRUTURA DO PROJETO:
+- Backend: Node.js/Express (para deploy no Render)
+- Frontend: Next.js (para deploy no Vercel)
+- Funcionalidade: Contador de visitas simples
+
+O QUE FOI CRIADO:
+
+1. BACKEND (pasta backend/):
+   - server.js: Servidor Express com endpoint GET /api/contador
+   - package.json: Dependências do backend
+   - .env.example: Exemplo de variáveis de ambiente
+   - README.md: Instruções de deploy no Render
+
+2. FRONTEND (pasta frontend/):
+   - Next.js configurado para consumir API do backend
+   - Página principal que exibe o contador de visitas
+   - package.json: Dependências do frontend
+   - .env.local.example: Exemplo de variável de ambiente (URL do backend)
+
+3. SCRIPTS:
+   - install_dependencies.bat: Instala dependências de ambos os projetos
+   - TesteOn.bat: Inicia backend e frontend
+
+4. DOCUMENTAÇÃO:
+   - Este arquivo (progress.txt) para acompanhar o progresso
+
+FUNCIONALIDADES:
+- Backend mantém contador em memória (incrementa a cada requisição)
+- Frontend faz requisição ao backend e exibe o contador
+- CORS configurado para permitir requisições do frontend
+
+PRÓXIMOS PASSOS:
+- Deploy do backend no Render
+- Deploy do frontend no Vercel
+- Configurar variáveis de ambiente em ambos os serviços
+
+ARQUIVOS ADICIONAIS CRIADOS:
+- GUIA_INICIO.md: Guia completo passo a passo para início local
+- INICIO_RAPIDO.txt: Guia rápido de referência para início local
+- configurar_ambiente.bat: Script para criar arquivos .env automaticamente
+- GUIA_DEPLOY.md: Guia completo passo a passo para deploy
+- DEPLOY_RAPIDO.txt: Guia rápido de referência para deploy
+- CHECKLIST_DEPLOY.txt: Checklist visual para acompanhar o progresso do deploy
+
+MELHORIAS NO CÓDIGO:
+- CORS melhorado no backend para aceitar múltiplas origens
+- Código preparado para produção
+
